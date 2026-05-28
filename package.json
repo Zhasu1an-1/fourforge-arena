@@ -1,0 +1,11 @@
+{
+  "name": "connect-four-arena",
+  "version": "1.0.0",
+  "description": "A modern Connect Four strategy arena with AI coach, local progression, rooms, and leaderboard.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node --check src/main.js && node --check server.mjs",
+    "preview": "node server.mjs"
+  }
+}
